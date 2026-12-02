@@ -8,7 +8,7 @@
 
 ## Ссылки
 
-- [Streamlit-приложение](ВСТАВИТЬ_ССЫЛКУ)
+- [Streamlit-приложение](https://car-price-regression.streamlit.app/)
 - [Ноутбук с решением и выводами](HW1_solved.ipynb)
 - [Подробные результаты экспериментов](RESULTS.md)
 
